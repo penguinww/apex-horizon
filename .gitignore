@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.local
+
+# Editor & OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Remote VM home directory dotfiles
+.android/
+.bash_logout
+.bashrc
+.cache/
+.config/
+.gemini/
+.gitconfig
+.gradle/
+.local/
+.npm/
+.profile

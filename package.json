@@ -1,0 +1,21 @@
+{
+  "name": "apex-horizon",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apex Horizon — Ultra-Realistic Mobile-First 3D Open-World Driving Game",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.14.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.1"
+  }
+}
